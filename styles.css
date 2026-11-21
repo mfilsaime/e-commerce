@@ -135,18 +135,14 @@ header {
   z-index: 2;
 }
 
-
-
-
-
 /*  
 
 HIGHLIGHTS
 
 */
 #highlights {
- position: relative;
- max-width: 100vw; 
+  position: relative;
+  max-width: 100vw;
 }
 
 #highlights::before,
@@ -169,7 +165,7 @@ HIGHLIGHTS
 
 #highlights::after {
   bottom: 1px;
-  transform: translateY(100%) rotate(100deg);
+  transform: translateY(100%) rotate(180deg);
 }
 
 .highlight__wrapper {
@@ -178,12 +174,12 @@ HIGHLIGHTS
 }
 
 .highlight {
-padding: 0 24px;
-width: calc(100% / 3);
-display: flex;
-align-items: center;
-justify-content: center;
-flex-direction: column;
+  padding: 0 24px;
+  width: calc(100% / 3);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
 }
 
 .highlight__img {
@@ -208,4 +204,7 @@ flex-direction: column;
 .highlight__para {
   text-align: center;
   max-width: 280px;
+}
+#features {
+  padding-top: 12vw;
 }
