@@ -208,3 +208,51 @@ HIGHLIGHTS
 #features {
   padding-top: 12vw;
 }
+
+
+
+
+
+/*  
+
+FEATURES
+
+*/
+
+#features {
+  padding-top: 8vw;
+  background-color: #7342d6;
+}
+  
+.books {
+  display: flex;
+  flex-wrap: wrap;
+}
+
+.book {
+  width: 25%;
+  padding: 24px;
+}
+
+.book__img--wrapper {
+  margin-bottom: 8px;
+  border-radius: 4px;
+  overflow: hidden;
+  display: flex;
+}
+
+.book__title {
+  font-size: 20px;
+  margin-bottom: 8px;
+}
+
+.book__ratings {
+  margin-bottom: 8px;
+  color: #fabf2a;
+}
+
+.book__price--normal {
+  text-decoration: line-through;
+  padding-right: 6px;
+  color: #bfbfbf;
+}
