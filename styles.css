@@ -209,10 +209,6 @@ HIGHLIGHTS
   padding-top: 12vw;
 }
 
-
-
-
-
 /*  
 
 FEATURES
@@ -223,7 +219,7 @@ FEATURES
   padding-top: 8vw;
   background-color: #7342d6;
 }
-  
+
 .books {
   display: flex;
   flex-wrap: wrap;
@@ -257,7 +253,6 @@ FEATURES
   color: #bfbfbf;
 }
 
-
 /*  
 
 RECENT
@@ -266,4 +261,20 @@ RECENT
 
 #recent {
   padding-top: 8vw;
+}
+
+/*  
+
+EXPLORE
+
+*/
+
+#explore {
+  background-color: rgba(115, 66, 214, 0.1);
+}
+
+.row__column {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
 }
